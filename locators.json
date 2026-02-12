@@ -1,0 +1,35 @@
+{
+  "Stage_Left End(X)": {
+    "strategy": "name",
+    "value": "0.0 m"
+  },
+  "Stage_Left End(Y)": {
+    "strategy": "name",
+    "value": "1.0 m"
+  },
+  "Stage_Right_End(X)": {
+    "strategy": "name",
+    "value": "15.5"
+  },
+  "Stage_Right_End(Y)": {
+    "strategy": "name",
+    "value": "4.0"
+  },
+  "Stage_Incline": {
+    "strategy": "name",
+    "value": "0.0 ft"
+  },
+
+    "SpeakerArray": {
+    "LA1O8-Array": [
+      "Array Speaker",
+      "Test Speaker 1",
+      "Test Speaker 2",
+      "Test Speaker 3",
+      "Test Speaker 4",
+      "Test Speaker 5",
+      "Test Speaker 6"
+    ]
+  }
+
+}

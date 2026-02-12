@@ -1,0 +1,26 @@
+{
+  "Settings": {
+    "High Pass Filter": [
+      "No HPF/Crossover",
+      "80 Hz QSC Crossover",
+      "100 Hz QSC Crossover",
+      "Butterworth 12 dB/oct.",
+      "Butterworth 24 dB/oct.",
+      "Butterworth 48 dB/oct.",
+      "Linkwitz-Riley 12 dB/oct.",
+      "Linkwitz-Riley 24 dB/oct.",
+      "Linkwitz-Riley 48 dB/oct."]
+    ,
+    "SpeakerArray": {
+      "LA-108 Array": [
+        "Array Speaker",
+        "Test Speaker 1",
+        "Test Speaker 2",
+        "Test Speaker 3",
+        "Test Speaker 4",
+        "Test Speaker 5",
+        "Test Speaker 6"
+      ]
+    }
+  }
+}
